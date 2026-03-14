@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Address Manager
+
+A modern web application for managing addresses with Excel export functionality.
+
+## Features
+
+- Add addresses with name, surname, street, postal code, city, country, and info
+- Country selection from a dropdown with all world countries (default: Germany)
+- Display addresses as a list
+- Export addresses to Excel file
+- Download the Excel file
+
+## Technologies
+
+- Next.js 16
+- TypeScript
+- Tailwind CSS
+- xlsx for Excel handling
+- country-list for country dropdown
 
 ## Getting Started
 
-First, run the development server:
+First, install dependencies:
+
+```bash
+npm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## API Routes
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `GET /api/addresses` - Retrieve all addresses
+- `POST /api/addresses` - Add a new address
+- `GET /api/addresses/download` - Download addresses as Excel file
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+Build the project for production:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run build
+npm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## GitHub Repository
 
-## Deploy on Vercel
+This project is set up to be pushed to a GitHub repository. Initialize git and push:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin <your-repo-url>
+git push -u origin main
+```
